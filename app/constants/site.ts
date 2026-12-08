@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -213,6 +223,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Create order, file, and entitlement tables",
       "Deliver secure links after successful payment",
       "Replace placeholder sections with product galleries"
+    ]
+  },
+  "login": {
+    "eyebrow": "Buyer access",
+    "title": "Turn purchase into instant access to files, kits, and download history.",
+    "description": "Sign in to unlock digital goods, licenses, and repeat retrieval without sending buyers back through support.",
+    "audience": "Buyers of templates, kits, assets, and premium downloads",
+    "emailLabel": "Purchase email",
+    "emailPlaceholder": "buyer@example.com",
+    "emailHint": "Use the same email you used for access, checkout, or your existing account.",
+    "trustPoints": [
+      "Buyers get one clear path from checkout into licensed files and updates.",
+      "Download history and entitlement state stay tied to the same identity.",
+      "The login page can reassure buyers before they ever ask for manual file delivery."
     ]
   },
   "heroMetrics": [
